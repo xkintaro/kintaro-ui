@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="logo.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -61,7 +61,9 @@ Bu projeyi aslında çok daha önce paylaşmıştım ama README dosyasını anca
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`React` · `CSS` · `React Icons`
+- `React`: bileşen kütüphanesi
+- `CSS`: bileşen stilleri ve tema değişkenleri
+- `React Icons`: bileşenlerde kullanılan simgeler
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -116,5 +118,5 @@ Bu proje MIT Lisansı altında lisanslanmıştır. Detaylar için [LICENSE](LICE
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="logo.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -61,7 +61,9 @@ I actually shared this project a long time ago, but I am only writing the README
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`React` · `CSS` · `React Icons`
+- `React`: component library
+- `CSS`: component styles and theme variables
+- `React Icons`: icons used inside the components
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -116,5 +118,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
